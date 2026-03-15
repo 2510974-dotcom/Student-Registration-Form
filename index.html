@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration Form</title>
+
+<style>
+body{
+    font-family: Arial;
+}
+
+form{
+    width: 400px;
+}
+
+label{
+    border: 2px solid black;
+    padding: 5px;
+    display: inline-block;
+    width: 150px;
+    margin-bottom: 5px;
+}
+
+input, select{
+    margin-bottom: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Student Registration Form</h2>
+
+<img src="Farm.webp" width="200">
+
+<form>
+
+<div>
+<label for="name">Name:</label>
+<input type="text" id="name" name="name">
+</div>
+
+<div>
+<label for="email">Email Address:</label>
+<input type="email" id="email" name="email">
+</div>
+
+<div>
+<label for="dob">Date of Birth:</label>
+<input type="date" id="dob" name="dob">
+</div>
+
+<div>
+<label>Gender:</label>
+<input type="radio" name="gender" value="male"> Male
+<input type="radio" name="gender" value="female"> Female
+</div>
+
+<div>
+<label>Hobbies:</label>
+<input type="checkbox" name="hobby" value="reading"> Reading
+<input type="checkbox" name="hobby" value="sport"> Sport
+<input type="checkbox" name="hobby" value="music"> Music
+</div>
+
+<div>
+<label for="course">Main Course:</label>
+<select id="course" name="course">
+<option>Information Technology</option>
+<option>Computer Science</option>
+<option>Business IT</option>
+</select>
+</div>
+
+<br>
+
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>
